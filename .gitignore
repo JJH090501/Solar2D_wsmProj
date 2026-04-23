@@ -1,0 +1,23 @@
+# Solar2D 빌드 파일
+/build/
+*.apk
+*.ipa
+*.aab
+
+# Solar2D 시뮬레이터 캐시
+.corona-simulator/
+*.lu  # 컴파일된 Lua 바이트코드
+
+# OS 파일
+.DS_Store        # 맥
+Thumbs.db        # 윈도우
+desktop.ini
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+
+# 환경설정 (API 키 등 민감한 정보)
+config.secret.lua
+secrets.lua
